@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.env
+deepsynth_tasks.json
+dataset/
+dataset.tar.gz
+.DS_Store
